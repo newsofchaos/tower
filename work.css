@@ -1,0 +1,17 @@
+:root { color-scheme: dark; background: #000; }
+body { margin: 0; }
+main {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+canvas {
+  display: block;
+  width: min(100vw, calc(100vh * 28 / 58));
+  width: min(100vw, calc(100dvh * 28 / 58));
+  height: auto;
+}
